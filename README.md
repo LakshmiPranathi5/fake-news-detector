@@ -14,7 +14,7 @@ A machine learning web app that classifies news articles as **Real** or **Fake**
 Fake and Real News Dataset from Kaggle (44,898 articles).
 
 ## Results
-Accuracy: XX% on the test set (80/20 split)
+Accuracy: 98.9% on the test set (80/20 split)
 
 ## Tech stack
 Python, pandas, scikit-learn, NLTK, Streamlit
